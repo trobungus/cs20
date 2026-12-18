@@ -1,0 +1,7 @@
+Chapter 9 Portfolio
+Skill builders: StudentRoster, Squares, Reverse (p209); CountLetters (p214).
+Mastery choice 1: EvensAndOdds, exercise 1 (p236).
+Mastery choice 2: Lockers, exercise 6 (p238).
+Critical thinking: p235, 1-4, 6-8, 10-12.
+Six IPO PDFs are beside their program files. Reflection and error logs are in their named folders.
+20 JUnit tests passed in Eclipse; evidence is in Tests.
